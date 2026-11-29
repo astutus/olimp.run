@@ -6,7 +6,7 @@ tags: ["training", "strength", "reflection", "decision-making"]
 hidden: false
 ---
 
-I completed the [October accumulation block](/posts/training-lab/) and repeated the same structure in November with slightly heavier weights. Two months of hypertrophy work while cutting.
+I completed the [October accumulation block](/posts/training-lab-block6-oct2026/) and repeated the same structure in November with slightly heavier weights. Two months of hypertrophy work while cutting.
 
 Body weight went from roughly 83.5-84 kg to a little over 79 kg. I used a meal delivery service and kept intake at around 2,500 kcal a day. The cut worked: visibly less fat, with muscle appearing to hold up well.
 
