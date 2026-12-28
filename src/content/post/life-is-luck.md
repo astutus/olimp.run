@@ -1,283 +1,188 @@
 ---
-title: "Life Is Luck and the Ambitions of a Ten-Year-Old"
-description: "At ten, John Morgan and I both went to the dentist and decided we needed to make money. It took me another 36 years to compare notes."
+title: "Notes on John Morgan's Life Is Luck"
+description: "John Morgan credits luck for much of his success and is obsessive about setting goals, planning his work and measuring the results."
 publishDate: "2026-12-27T22:13:07Z"
 tags: ["books", "reflection", "personal growth", "decision-making", "mental models", "learning"]
 hidden: false
 ---
 
-I was ten years old when I figured out what I wanted to do with my life.
+I rarely listen to podcasts. If you catch me listening to somebody on YouTube, especially while I'm doing my morning exercises, chances are it'll be Jim Rohn.
 
-I wanted to make enough money to go to the dentist.
+God knows how I ended up watching an episode of *The Iced Coffee Hour* with John Morgan, the founder of the American law firm Morgan & Morgan. About [fifty minutes into the conversation](https://www.youtube.com/watch?v=QcmFzUrhhrc&t=3064s), they got onto the subject of luck.
 
-I'd already been to one, which was how I arrived at this rather unusual career objective. I remember having my teeth drilled without an anesthetic. It hurt like hell. Then I found out that my aunt had gone to a private dentist, gone to sleep and had five teeth taken care of under general anesthesia.
+I'd given quite a bit of thought to the role luck plays in our lives. A lot of what Morgan was saying sounded familiar. The difference was that he'd put together a whole philosophy of luck while I had a loose collection of observations.
 
-Five teeth. And she'd slept through the whole bloody thing.
+Then I did something even more unusual than listening to a podcast.
 
-As I recall, it cost something like half a month's pay for one of my parents. I remember thinking that I'd better study hard so that when I grew up I'd have enough money to do what my aunt had done.
+I bought the guest's book.
 
-That memory came back to me this December as I was reading about a ten-year-old boy in Kentucky.
+Reading [*Life Is Luck*](https://www.forthepeople.com/blog/john-morgan-dismantles-self-made-myth-new-book-life-luck/), I discovered that Morgan and I had quite a bit more in common than our views on luck. The biggest surprise involved a dentist. I'll come back to that.
 
-[John Morgan was sitting in the dentist's chair](https://www.youtube.com/watch?v=lKVrMeBkk1k) listening to his father discuss how much it would cost to save his tooth. A root canal was expensive. Pulling the tooth was cheap.
+Most mornings Jim Rohn reminds me how much reading I could get done at ten pages a day. Given how packed my days are, it was often 11:45 p.m. by the time I got around to taking his advice. I stuck to my daily minimum, finished the book and picked up quite a bit of English vocabulary along the way. Gary Keller and Jay Papasan mention [66 days](https://the1thing.com/will-you-accept-the-66-day-challenge/) as an average for building a habit. I'm working on it.
 
-Out came the tooth.
+## The family you get
 
-Morgan decided that the next time he needed something like that done, he wanted to be in a position to pay for it himself. He went into business delivering newspapers. Eventually he founded Morgan & Morgan, the American law firm, and became a billionaire.
+If I had to pick one example of what Morgan calls *pure luck*, I'd start with the parents you get.
 
-Well, I can afford a very good dentist.
+You have no say in where or when you're born, the genes you inherit or who gets to bring you up. And with parents you enter the lottery twice. You inherit a good deal from them at birth. Then you spend the most impressionable years of your life watching how they handle money, how they treat people and what they do when things go wrong.
 
-Apparently, the two of us differed somewhat in the scope of our ambitions.
+Take the family Morgan grew up in.
 
-## Ten pages at 11:45 p.m.
+At eleven, he was delivering newspapers in Lexington, Kentucky. To get into the business, he had to buy a paper route. To buy the route, he needed a loan. His grandmother went down to the bank with him and cosigned it.
 
-I came across Morgan quite by accident while listening to a podcast. I liked the way the guy thought and wanted to spend a little more time inside his head. As luck would have it, he'd written a book called [*Life Is Luck*](https://www.forthepeople.com/blog/john-morgan-dismantles-self-made-myth-new-book-life-luck/).
+Morgan is very proud of having been a paperboy. He thinks the kids who wanted to own a route already had the seed of an entrepreneur in them. He had a debt to pay off and customers who expected their paper every single day, whatever the weather. If the paper went missing from somebody's doorstep, back on the bike he went to deliver another one.
 
-Before I get into what I learned from Morgan, there's one thing I'm particularly pleased about. I finished the damn book.
+In the foreword there's a story about John waking up one night to find his father taking the money he and his brothers had earned selling papers.
 
-How do you eat an elephant? One bite at a time. I've known the answer to that question for decades. This December I finally got around to eating some elephant.
+His grandmother helped him get into business. His father helped himself to the proceeds.
 
-I took Jim Rohn's advice and started reading at least ten pages a day. I put the book on my bed. On quite a few occasions I'd get to the bedroom at 11:45 p.m. and there it was, waiting for me.
+Asked what he did about it, Morgan said they'd just have to sell more papers.
 
-Now, I read slowly. Give me an interesting idea and I'll happily spend half an hour arguing with the author. I was also reading in English and, for the first time in what feels like a hundred years, actually working on my English again.
+I was reading T. Harv Eker at the time and paying particular attention to three things he associates with playing the victim. *Blaming, justifying and complaining.* I wrote about them in [December with Eker](/posts/december-with-eker/).
 
-In the space of a couple of sentences, Morgan describes how *hell-bent* he was on paying off a loan and how *daunting* it was to be in debt at eleven. By the time I'd finished with the book, Morgan had made quite a contribution to my Anki collection.
+Given the poverty and the alcoholism Morgan grew up with, I kept expecting to come across at least some of the three. What struck me was how little of any of them I could find. On several occasions he even described how he'd managed to turn a particularly lousy piece of luck into good luck.
 
-He'd also made a small dent in my sleep. Given how much importance I attach to sleep, the obvious improvement for 2027 is to move the reading to an earlier hour.
+Then, almost in passing, Morgan mentions the phone calls from his dad. As I remember it, his father would tell him all about the things he'd do for the family if he won the lottery. John knew how much pleasure his dad got out of talking about it, so he'd hear him out.
 
-Still, there's something immensely satisfying about getting to the last page of a book this way. Especially when I think of all the evenings on which, had you asked me whether I had time to sit down and read a book, I'd have told you I didn't.
+I kept thinking about the money those boys had earned delivering papers. It takes a hell of a lot of generosity to let your dad enjoy the idea of providing for the whole family when you remember him taking your earnings while you slept.
 
-## How lucky can one paperboy get?
+## From basketball to Las Vegas
 
-About that loan. In Lexington, Kentucky, Morgan had to *buy* his paper route. Morgan's grandmother went to the bank with him and cosigned the loan.
+In sports, the contribution of pure luck is particularly easy to see. You can decide how hard you're going to train for basketball. You have considerably less influence over how tall you're going to be.
 
-Until I read that, I thought being a paperboy consisted of riding a bicycle and throwing newspapers at people's houses. Here was an eleven-year-old with debt, customers and complaints to deal with. If somebody stole the paper from a customer's doorstep, guess who had to get back on his bike?
+Morgan gives quite a bit of attention to what we're born with, from physical characteristics to intelligence and aptitude. He also devotes an entire chapter to tenacity. The same kid who got lucky in the genetic lottery still has to turn up for practice. And a play that looks like a spectacular stroke of luck in the last few seconds of a game may be one the team has rehearsed hundreds of times.
 
-Morgan suspects that the entrepreneurial seed was already there in the kids who wanted to own a route. I wonder how much of an entrepreneur you became in the process of owning one. By the time some of us got around to reading our first book on business, these kids had years of experience collecting money from people who owed them some.
+I found parts of the book tedious. By the time we'd been through baseball, basketball, music, Hollywood and the advantages of being exceptionally good-looking, I had the impression Morgan was still trying to convince me of something I'd been quite happy to concede right at the start.
 
-There's a story in the foreword about Morgan waking up to find his father taking money he and his brothers had earned selling papers. Asked what he did about it, Morgan's answer was that they'd just have to sell more papers.
+Then there's the lottery Morgan describes in *In-Laws and Outlaws*. You can put a great deal of thought into choosing your spouse. Good luck choosing whom your children marry.
 
-I was reading T. Harv Eker at the time and had started paying attention to how often I caught myself blaming somebody, justifying my behavior or complaining. I wrote about it in [December with Eker](/posts/december-with-eker/).
+As for the chapters on lotteries, casinos and sports betting, I spent a week in Las Vegas in 2025 and didn't play a single slot machine. That should give you some idea of my interest in the subject.
 
-Try reading Morgan's account of growing up with alcoholism in the family, watching his father take the kids' earnings and losing a perfectly salvageable tooth because there wasn't enough money to save it. He could have kept all three of Eker's categories going for several hundred pages.
+One detail stuck with me, though. Morgan enjoys gambling, and his limit is $30,000 **for the entire stay**. Once it's gone, he's done. He expects to lose money and treats it as the price of the entertainment. What impressed me was how modest a limit he'd set himself relative to what he could afford.
 
-What fascinated me was how often, by the time he'd finished telling me about a particularly lousy piece of luck, he'd made a pretty good case for how lucky he'd been.
+## Making money and keeping it
 
-I doubt I'd have been able to sell that interpretation to either of us in the dentist's chair.
+Morgan considers it harder to keep money than to make it. Greed, in his view, is a particularly effective way of bringing bad luck upon yourself. He has very little enthusiasm for penny stocks, likes S&P 500 index funds and is a great admirer of Warren Buffett and Morgan Housel's *The Psychology of Money*.
 
-Morgan goes as far as suggesting that luck might account for 99 percent of what we achieve. I have no idea how you'd go about measuring that. I do like the intellectual honesty of a guy who's done extraordinarily well for himself giving so much credit to circumstances over which he had absolutely no control.
+I did have a bit of an argument with Morgan, and indirectly with Housel, about compound interest.
 
-Take the country and the family you're born into, the genes you inherit, the people who happen to live next door. Then consider how much credit we take for our intelligence, our aptitude for a particular activity, even our tenacity, resilience and grit. How much say did I have in the original distribution of those?
-
-My enthusiasm did begin to wear a little thin as I worked my way through baseball, basketball, the lottery, sports betting, Hollywood, beautiful people and several chapters on music. At some point I was prepared to concede that luck played a role in absolutely everything if we could please move on.
-
-Although I have to give him *In-Laws and Outlaws*. You can put a great deal of thought into choosing your wife. Good luck choosing whom your children marry.
-
-Of all the examples of pure luck in the book, my favorite is how Morgan met his wife, Ultima.
-
-One afternoon, while in law school, he decided to go to Mass to clear his head. He rarely went during the week. There were perhaps twenty people in the church. When he got in line for Communion, there was a young woman standing in front of him. As she turned to go back to her pew, he saw her face.
-
-He's wondered a thousand times what his life would have been like had he decided to go somewhere else that afternoon.
-
-I'm much more interested in what would have happened had he gone to exactly the same church, stood in exactly the same line, seen exactly the same woman and then gone home.
-
-He walked up to a complete stranger, introduced himself and asked for her phone number.
-
-That's a hell of an important detail in a story about luck.
-
-## The bets I didn't place
-
-Morgan calls it *return on luck*. Two people get the same lucky break. One of them does something with it. Years later, if you ask the other guy to list the lucky breaks he's had in his life, that particular one might never make the list.
-
-I wonder how many I've left off mine.
-
-There's a line usually attributed to Wayne Gretzky that I've heard God knows how many times.
-
-> You miss 100 percent of the shots you don't take.
-
-It occurred to me that in a few areas of my life I could tell you, with ridiculous precision, how many shots I'd taken this year. I could pull up my running mileage, the weights, sets and reps for individual exercises, how many flashcards I'd reviewed and the results of my exams.
-
-How many times did I ask somebody for an introduction to a person I wanted to meet? How many business opportunities did I actively pursue? How many times did I get as far as asking somebody to pay me for something of my own?
-
-I've done a lousy job of all three.
-
-The funny thing is that I spent a week in Las Vegas this year and didn't play a single slot machine. I have absolutely no interest in gambling. Even so, I liked a rule I jotted down from the casino chapter. The figure I wrote down was $30,000. The part I liked was *for the entire stay*. Have a particularly unlucky first evening and you've just freed up the rest of the week for sightseeing.
-
-I found my own limit of zero very easy to enforce.
-
-What I find interesting is how differently the arithmetic works in a casino and in some of the situations in which I've been equally reluctant to take a shot.
-
-Suppose I ask somebody who runs a business to walk me through a problem I think I can solve for him. He tells me he's already solved it. If I'm smart enough to ask him how, I might leave that conversation knowing who my competitors are, what they charge, what he likes about them and what still pisses him off.
-
-I could get turned down ten times and be in a much better position to make my eleventh offer. Try explaining to a slot machine how much you've learned from your last ten attempts.
-
-When people talk about the law of averages, it's tempting to think I'm owed a success once I've accumulated the requisite number of failures. I'm quite sure nobody owes me a damn thing. I can, however, take more shots, learn something from the misses and occasionally find an opportunity where a single success would pay for an awful lot of unsuccessful attempts. Morgan calls those *moonshots*.
-
-All of which assumes I can afford to keep playing.
-
-## Bad luck I can arrange for myself
-
-Morgan spends quite a few chapters on money. He's a great admirer of Warren Buffett and of Morgan Housel's *The Psychology of Money*. He likes the S&P 500, has very little enthusiasm for penny stocks and makes a good case for greed as a particularly effective way of introducing bad luck into your life.
-
-I particularly liked the title of Chapter 13, *It's Hard to Make Money (And Even Harder to Keep It)*.
-
-I did have an argument with him, and indirectly with Housel, about compound interest. Neither of them was present, which gave me a considerable advantage.
-
-I've seen enough illustrations of what happens to a modest sum of money left to compound for forty years at a very respectable annual rate of return. Having lived through the interest rates banks were paying before COVID and the inflation that followed, I was getting a little irritated with how beautifully the whole thing worked on paper.
-
-My original objection was that in practice compound interest didn't work quite as advertised. On reflection, that was a lousy way to put it.
-
-Suppose I earn 5 percent a year after tax and inflation is 8 percent. At the end of the year I have 105 in my account and the stuff I could have bought for 100 now costs 108. My real return is about minus 2.78 percent. Keep those conditions in place for ten years and I've lost roughly a quarter of my purchasing power.
-
-Compound interest works beautifully in both directions.
+I remember what banks were paying on deposits before COVID and what happened to inflation a little later. My initial reaction was that compounding looked much better on paper than it did in practice. That was a poor way to put it. A negative real return compounds just as reliably as a positive one.
 
 **We spend a hell of a lot of time admiring the mathematics of compounding and considerably less time discussing how to earn and sustain a positive real return over several decades.**
 
-There's another way a few good years can get expensive. If I manage to convince myself that every cent I made was a consequence of my superior intelligence, how much am I going to be prepared to risk the next time I'm absolutely sure I'm right?
+## Taking shots and getting a return on luck
 
-This is where I appreciate Morgan's willingness to call himself lucky. It might be one of the more practical ways of hanging on to the money.
+For all the pages Morgan devotes to money, my favorite example of a return on luck is how he met his wife, Ultima.
 
-It also helped me sort out what sounded like contradictory advice a few chapters later. Be bold. Tolerate uncertainty. Make big decisions. Treat failure as a friend. And while you're at it, draw up a contingency plan.
+One afternoon in law school he decided to go to Mass to clear his head. He rarely went during the week. There were perhaps twenty people in the church, and the young woman standing in front of him in the Communion line caught his eye.
 
-Morgan can look at a painful failure and see how the lessons he learned from it kept paying off years later. I buy that. I also like his advice to go a little easier on yourself when you screw up. Still, how friendly I feel toward a failure on Monday morning is going to depend a great deal on what I committed myself to on Friday afternoon.
+That the two of them happened to be in that particular church that afternoon was pure luck. Walking up to a complete stranger, introducing himself and asking for her phone number took a little initiative on John's part.
 
-If I'm considering going into business with somebody, I'd like to know what happens if he wants out, if our biggest customer leaves or if the whole operation depends on one person who suddenly becomes unavailable. Which of those risks could put us out of business? What can we do about them now? Who else knows how to do the work? At what point do we sell, close or have another go at it? And how often do we revisit the answers?
+That's the idea behind Morgan's **return on luck**. Once a lucky break comes your way, how much do you make of it?
 
-I can be quite imaginative when it comes to dreaming up catastrophic scenarios. I might as well put that talent to work. A couple of hours spent working out how I'd survive a failure might be all it takes to get me to risk one.
+There's also quite a bit you can do about how often you get a break in the first place. One of Morgan's recurring pieces of advice is to take more shots. Ask. Try things. Give somebody a chance to say yes.
 
-## Never eat alone
+It's the old line attributed to Wayne Gretzky.
 
-There's an entire category of opportunities for which I'll never get to decide how much I'm willing to risk. I won't even know they existed.
+> You miss 100 percent of the shots you don't take.
 
-Imagine two people having lunch. One of them describes a problem that happens to be right up my alley. The other knows me well, knows what I can do and has enough confidence in me to put his reputation on the line by recommending me.
+That's what I find useful about the *law of averages*. Ten misses don't mean you're due a hit on the eleventh attempt. But ask ten people who could each say yes and you've given yourself a much better chance than if you'd stopped after asking the first one.
 
-What an incredibly lucky bastard I am that those two happened to have lunch together.
+Occasionally, one of those opportunities has the potential to change the course of your life. Morgan devotes a chapter to those rare *moonshots*.
 
-Now work backward. How did the second guy get to know me that well?
-
-By the time I got to Morgan's chapter on networking, I'd already spent a good part of the book wondering whether there was anybody in the United States the man didn't know. What I found much more interesting than the names was how far back some of those relationships went.
-
-I can do a three-week sprint to prepare for an exam. I'd love to see how far I get with a three-week sprint to develop a circle of people who know me, trust my judgment and would happily introduce me to their friends.
-
-Especially if I start the sprint the day I need the introduction.
-
-Morgan writes about givers and takers. An uncomfortable little exercise is to turn that lunch around. How many times this year was I the second guy? Whose work do I know well enough to recommend? Do I even know what the people I like and respect are trying to accomplish at the moment?
-
-I work remotely. I can organize a perfectly productive day, get my training in, spend the evening learning something and go to bed without having met a single new person. Repeat that often enough and I've done a pretty thorough job of eliminating a whole class of lucky accidents from my life.
-
-The next time somebody invites me somewhere and my first thought is *Why bother?*, I think I'll give it a little more thought.
-
-After all, what could possibly happen at a weekday Mass attended by twenty people?
-
-## Who's in my corner?
-
-There are also people whose contribution to my good luck might consist of telling me to get off my ass when I've decided I've had enough.
-
-Morgan ends the book with a chapter called *Answer the Bell*. The story that stuck with me was the third fight between Muhammad Ali and Joe Frazier, the *Thrilla in Manila*.
-
-After fourteen rounds, Frazier could barely see. He wanted to go out for the fifteenth. His trainer, Eddie Futch, stopped the fight.
-
-According to [one account from Ali's corner](https://www.thefightcity.com/the-thrilla-in-manila-muhammad-ali-joe-frazier-ali-vs-frazier-george-foreman-boxing-history/), Ali himself had asked to have his gloves cut off. Angelo Dundee carried on getting him ready. Whether Ali would have come out for the last round is one of those questions boxing fans can argue about forever. There was no fifteenth round.
-
-There's a much better documented example in [Ali's first fight with Sonny Liston](https://www.si.com/boxing/2014/02/25/muhammad-ali-vs-sonny-liston). His eyes were burning, he could barely see and he wanted the gloves off. Dundee sent him back out. A few minutes later he was the heavyweight champion of the world.
-
-My first thought was that perhaps we'd been giving Ali a little too much credit. How much of the bloody fight did Dundee win?
-
-Morgan's point is worth remembering the next time I'm convinced I'm out of gas. The guy across the ring has no idea how close I am to quitting. I have equally lousy information about what's going on in his corner. I can make a very convincing case for giving up based on a remarkably one-sided assessment of the situation.
-
-Sometimes just answering the bell improves my chances of getting lucky.
-
-But look at those two trainers in Manila. One was getting his man ready to go back out. The other had the guts to stop a fighter who desperately wanted to continue. I'd consider myself exceptionally lucky to have somebody in my corner who could tell the difference.
+He also calls failure a friend. Some of the lessons he learned from painful mistakes kept paying off for years. His advice is to be bold enough to make big decisions under uncertainty and to have a little compassion for yourself when you get one wrong.
 
 ## Hope is not a plan
 
-Of course, before I go looking for somebody to push me through another round, it would be nice to know how I ended up in that particular fight.
+For a guy who's prepared to give luck so much credit for his success, John Morgan is absolutely obsessive about planning his work and measuring the results.
 
-Of the 41 chapters in the book, the ones on first principles thinking, planning and setting goals gave me the most work to do before the end of the year.
+He starts with *first principles thinking*. Question the assumptions, break the problem down into its smallest parts and identify what actually needs solving. Then come up with a workable solution and implement it.
 
-I quite like Morgan's approach to reasoning from first principles. Question the assumptions, break the problem down into its smallest parts, work out what the actual problem is, come up with a solution that might work and implement it.
+Morgan compares a plan to a map. Here's how he goes about drawing one.
 
-Let's try that on something I've been giving a lot of thought to lately.
+1. **Write down three goals for the year.** Use the SMART criteria to make each goal specific, measurable, achievable, relevant and time-bound.
+2. **Set priorities.** Take stock of the resources available, including your own abilities and the time and energy you can realistically devote to each goal.
+3. **Write an action plan.** Work out what you're going to do to get from where you are to where you want to be. Set shorter-term goals along the way.
+4. **Measure progress throughout the year.** Go back to the goals regularly, check the results against the plan and use the progress you've made to keep yourself motivated.
 
-*What should I learn next if I want to start a business in 2027?*
+In business, for instance, Morgan sets specific targets for revenue and expenses. The difference gives him his target for net profit. If profit falls short, tracking all three tells him whether revenue is below plan, expenses are running high or both.
 
-There's an assumption in the first five words that I could quite easily spend the whole of 2027 failing to notice.
+Three goals take up very little space on a sheet of paper. What struck me was how much of Morgan's attention they occupy for the rest of the year. He describes himself as obsessed with setting goals, monitoring them and measuring his progress.
 
-Suppose I already know enough to solve an expensive problem for somebody. Who is that somebody? How does he handle it today? How much does it cost him? Can I get him on the phone? Would he pay me to take care of it?
+He applies much the same discipline to contingency planning. Identify the risks, rank them and do what you can to reduce them ahead of time. Work through different scenarios, decide who will handle what and build a network of people you can call on as circumstances change. Review the plan and update it.
 
-Which of those questions am I going to answer by signing up for another course?
+Reading this, I was reminded of a problem I identified in myself some time ago. The *soldier* works his ass off. The *commander* occasionally does a lousy job of deciding what deserves all that effort and drawing up a decent plan. I'm getting better at it, but I still catch myself making the same mistake.
 
-I might discover in the very first conversation that I'm missing a critical skill. Fine. Now I know what to learn, why I need it and who might be willing to pay me once I've learned it. That's a pretty good return on a phone call.
+## Never eat alone
 
-Morgan writes down three goals each year. He keeps going back to them throughout the year and is quite happy to describe his interest in setting, monitoring and tracking goals as an obsession.
+One of the more entertaining aspects of reading Morgan is finding out, chapter after chapter, who else the man knows.
 
-I've known what a SMART goal is for years. Specific, measurable, achievable, relevant and time-bound. I could probably have saved myself a fair amount of trouble by paying a little more attention to the R.
+He makes a strong case for being sociable. The wider your circle of friends and professional contacts, the more likely it is that somebody you know will hear about an opportunity, introduce you to the right person or have the answer to a problem you're struggling with.
 
-Take the Prometheus Certified Associate exam. I spent three weeks studying, made roughly 250 flashcards and passed on my first attempt with 93 percent. I wanted to close a very specific gap in my understanding of observability. I'm pleased I did it.
+His advice is to put as much thought into maintaining those relationships as you do into making new ones. Spend time with people. Keep in touch. Consider saying yes to invitations you'd normally dismiss with a quick *Why bother?* Building a professional network takes sustained attention. You can't do it in a sprint.
 
-Now suppose I sit down on January 1, pick another twelve certifications and draw up an absolutely beautiful plan for passing one a month. By December I'll have had twelve opportunities to measure my progress, a dozen independent assessments of my competence and possibly a very impressive collection of digital badges.
+Morgan readily admits that plenty of people are smarter than he is and makes a point of surrounding himself with them.
 
-How far along am I with the business?
+The last chapter of the book gave me one more reason to pay attention to the people I surround myself with.
 
-When I first tried to put my finger on the problem, I thought of myself as a pretty good soldier who needed to spend more time being the commander. Even that assessment was a little too generous. It suggested I was perfectly capable of drawing up a good plan once I'd decided which hill to take.
+## Answer the bell
 
-Sometimes I do a lousy job of writing down what I'm trying to accomplish in the first place. Sometimes the plan is equally lousy. And sometimes, if I'm honest, I just find myself something to do so that I can get on with doing something.
+After fourteen rounds of the *Thrilla in Manila*, Joe Frazier could barely see. He wanted to go out for the fifteenth. His trainer, Eddie Futch, stopped the fight.
 
-If the order is to read ten pages a day, the soldier will be sitting on the edge of the bed at 11:45 p.m. reading the damn book. It apparently takes a little longer for somebody at headquarters to notice he's cutting into his sleep.
+According to [one account from Muhammad Ali's corner](https://www.thefightcity.com/the-thrilla-in-manila-muhammad-ali-joe-frazier-ali-vs-frazier-george-foreman-boxing-history/), Ali himself had asked to have his gloves cut off. Angelo Dundee carried on getting him ready. Whether Ali would have come out for the last round, we'll never know.
 
-**The better the soldier, the more expensive his commander's mistakes can get.**
+Morgan's point is worth remembering. When you're convinced you're out of gas, the guy on the other side has no idea how close you are to quitting. And you have very little idea how much he's got left in him. Sometimes just answering the bell improves your chances of getting lucky.
 
-I like John D. Rockefeller's idea of being your own tyrant. I have plenty of experience bossing myself around. Let's see how good a tyrant I am when the job requires me to concentrate on three things and leave a few dozen perfectly respectable alternatives alone.
+What I kept coming back to was Dundee.
 
-I'm going to spend the remaining days of December working on the orders for 2027. I like Morgan's limit of three. For each goal that makes the cut, I want to be able to answer a few questions on paper.
+In [Ali's first fight with Sonny Liston](https://www.si.com/boxing/2014/02/25/muhammad-ali-vs-sonny-liston), there's very little doubt about what happened. Ali's eyes were burning, he could barely see and he wanted the gloves off. Dundee sent him back out. A few minutes later Ali was the heavyweight champion of the world.
 
-- Where am I now, where exactly do I want to be by the end of the year, and why is getting there worth a year of my life?
-- What am I prepared to give up to make room for it? Do I have the time, money, skills and energy the plan assumes I have?
-- What has to happen in the first few weeks? Who do I need to talk to, and what do I need to ask for?
-- When I sit down to review my progress, what evidence would convince me to change the plan?
+How much credit does the guy in the corner get for that title?
 
-For the business, I'd like to see a name on that first page. Somebody I can actually call. And if I write down how much I want to earn, I'd better be able to explain how many customers that implies, what they'd have to pay me, what it would cost to deliver the service and how much I'd have left. I've given some of my training blocks more thought than I've given those numbers.
+You can be Muhammad Ali and still have a moment when you'd happily call it a day. How lucky do you have to be to have somebody standing right there who can get you back on your feet and send you out for another round?
 
-Morgan compares a plan to a map. Give me a route and I'll follow it down to the last turn. I'd like to spend a few days making bloody sure I want to go where it leads.
+## What I took away from John Morgan
 
-There's one more question I want to answer before I pick the destination.
+There are more than eight billion people on this planet. [Forbes counted 3,428 billionaires](https://www.forbes.com.au/news/billionaires/the-forbes-billionaires-list-top-200/) on its 2026 list. What I enjoyed most about the book was getting to see, in some detail, how one of those guys thinks and what he actually does.
 
-## What would I ask for?
+One of Morgan's observations about the very rich people he's met is that most of them are no more intelligent than the rest of us. Some, by his own account, are downright dumb. He makes an exception for quite a few people in technology.
 
-Toward the end of the book, Morgan makes an observation about the very rich people he's met. By and large, he doesn't find them any more intelligent than the rest of us. Some of them, in his assessment, are downright dumb. He makes a generous allowance for the technology crowd.
+What stuck with me even more was his observation about how much happiness all that money had bought him. He remembers buying something for his brother back when he could barely make ends meet himself. He got more joy out of being able to do that than he did out of making a fortune.
 
-As somebody who works in IT, I appreciate the courtesy. It does rather spoil a perfectly good excuse for my lack of billions.
+Morgan comes down firmly on the side of the givers. It reminded me of Jim Rohn's advice to learn to give while you still have very little. Waiting until you have more money than you need could give you a lifetime of practice at putting it off.
 
-Morgan is quite comfortable acknowledging that plenty of people are smarter than he is. He's made a point of surrounding himself with some of them. I'm increasingly interested in learning from people who've done things I haven't even had the sense to attempt.
+If I had to reduce all my notes to a few things worth borrowing from Morgan, I'd keep these.
 
-For all the money he's made, one of the moments of happiness he remembers most vividly was being able to buy something for his brother back when they could barely afford anything for themselves. He writes about faith, his own imperfections, the things we worry about that never happen, and what it means to spend a life loving and helping other people.
+- Create more opportunities to get lucky. Take more shots, ask more often and make the most of the breaks you get.
+- Be obsessive about planning, taking action and measuring the results.
+- Build a network of people and put in the time to maintain those relationships. Pay particular attention to who's in your corner.
+- Help people now, even if you have very little to spare.
 
-That little story about his brother did more for me than most of the discussion about purpose.
+## About that dentist
 
-Jim Rohn used to advise people to learn to give while they still had very little. I can see the problem with waiting. If I spend the next twenty years practicing all the reasons I can't afford to give anything away, what exactly do I expect to be good at in twenty years?
+[John Morgan was ten](https://www.youtube.com/watch?v=lKVrMeBkk1k) when he sat in a dentist's chair listening to his father discuss the cost of saving his tooth. A root canal was expensive. Pulling the tooth was cheap.
 
-It also made me reconsider my rather condescending assessment of the ambitions of a ten-year-old boy.
+Out came the tooth.
 
-He understood something about money that I still think is worth remembering. He knew exactly what he wanted it to do for him. I could give you a much more precise figure for how much I'd like to earn today. Ask me what I want that money to do, and for whom, and I think the kid might have me beaten for clarity.
+Morgan decided that the next time he needed something like that done, he wanted to be able to pay for it himself. Shortly afterward, he bought that paper route.
 
-And then there's the second half of the plan.
+I was about the same age when I had my teeth drilled without an anesthetic. It hurt like hell. Then I found out that my aunt had gone to a private dentist and had five teeth taken care of under general anesthesia. As I recall, it cost roughly half a month's pay for one of my parents.
 
-*I'd better study hard.*
+I remember thinking I'd better study hard so that when I grew up I could afford to do what my aunt had done.
 
-Thirty-six years later, give me almost any problem involving my professional future and see how long it takes me to come up with that particular solution.
+Well, Morgan became a billionaire. I can afford a very good dentist.
 
-I remember reading a poem by Jessie B. Rittenhouse in Gary Keller and Jay Papasan's *The ONE Thing*. It's called [*My Wage*](https://www.gutenberg.org/cache/epub/10763/pg10763.html.utf8#:~:text=I%20bargained%20with%20Life%20for%20a%20penny). A man bargains with Life for a penny and spends his days working for the miserable wage he negotiated. Only much later does it occur to him what a lousy negotiator he'd been.
+Apparently, we differed somewhat in the scope of our ambitions.
+
+That reminded me of a poem Gary Keller and Jay Papasan quoted in *The ONE Thing*. In [*My Wage*](https://www.gutenberg.org/cache/epub/10763/pg10763.html.utf8#:~:text=I%20bargained%20with%20Life%20for%20a%20penny), Jessie B. Rittenhouse writes about bargaining with Life for a penny and getting paid exactly what she'd asked for.
 
 > I worked for a menial's hire,  
 > Only to learn, dismayed,  
 > That any wage I had asked of Life,  
 > Life would have paid.
 
-I have my doubts about Life's willingness to pay me any damn figure I care to name. I've just finished an entire book about luck.
+I got exactly what I asked for, too.
 
-What I find harder to dismiss is the possibility that I've spent the last 36 years doing an exceptionally good job of carrying out a plan drawn up by a ten-year-old boy.
-
-Under the circumstances, I think he negotiated a pretty good deal.
-
-I'm 46 now. I can afford the dentist.
+In my defense, I was ten when I negotiated that deal. I'm 46 now.
 
 **I think it's time I went back to the negotiating table.**
