@@ -1,355 +1,195 @@
 ---
-title: "2026 Review - AI and My Third Spring"
-description: "I spent 2026 figuring out how to be the one engineer a founder would still need. It took me most of the year to get interested in the other job."
+title: "2026 Review - Who Got My Best Hours?"
+description: "A year of rapid change in AI, four certifications, stalled training records, and a hard look at how I spent my time."
 publishDate: "2026-12-31T10:00:00Z"
-tags: ["review", "ai", "business", "career", "reflection", "learning", "training", "parenting", "mental models"]
+tags: ["review", "ai", "business", "career", "reflection", "learning", "training", "personal growth"]
 hidden: false
 ---
 
-One way to measure what AI did to white-collar work in 2026 is to count the people who lost their jobs.
+2026 was a year in which I felt an almost constant sense of urgency. I worked hard, learned a great deal and accomplished quite a few of the things I set out to do. Yet I often went to bed feeling that I was falling behind.
 
-Good luck counting the jobs that never got advertised.
+Going through my diary and this year's posts, I can see why. Some of the things that mattered most to me received remarkably little of my time.
 
-Take Aelos, a company that helps people move from one country to another. Its CTO does all the engineering. According to Ali Benslimane, the CEO and cofounder, building the same product without AI would have required four or five engineers and considerably more time.
+In [my 2025 review](/posts/2025-review-systems-mentors-cost-of-intensity/), I identified a tendency to concentrate on areas where progress was easy to measure. This year exposed another problem. I can be extremely disciplined about execution and still make poor decisions about what deserves to be executed.
 
-Did AI cost three or four people a job there?
+## By the numbers
 
-For a start, you'd have to know whether there would have been a company to hire them.
+| Metric | 2026 |
+| --- | --- |
+| New IT certifications | 4 |
+| Blog posts before this review | 32 |
+| Books covered in blog posts | 9 |
+| Morning gymnastics | Every day, just over 6 minutes |
+| Garmin walking streak | 730 days |
+| New running and upper-body strength PRs | 0 |
+| Body weight during the autumn cut | ~84 kg to just over 79 kg |
+| [Skiing with my daughter in January](/posts/mastery-training-ski-progress/) | 28.3 hours, 137.4 km |
+| Time spent studying custom cabinetry | 38 hours |
 
-The example comes from [a survey Stripe published on December 17](https://stripe.com/blog/atlas-10-year-census). More than a thousand founders who'd used Stripe Atlas took part. Of those who started a company in 2026, **39% said that without AI they wouldn't have started it at all.**
+I'm using the five dimensions of growth I defined in [From Soldier to Commander](/posts/from-soldier-to-commander/) in 2025, with separate sections for work and fatherhood.
 
-I don't know how Benslimane answered that question. Having just gone through a year's worth of my own writing, I do know which job in that story interested me most.
+## AI and my professional life
 
-I spent the better part of 2026 figuring out how to be the one engineer the founder would still need.
+For me, the defining development of 2026 was the speed at which AI advanced. After reading Kai-Fu Lee's *AI Superpowers* in 2025, I expected substantial disruption of white-collar work. I seriously underestimated how soon it would happen.
 
-## What I got wrong about AI
+In just 102 days, from September 8 to December 19, we saw AI contribute to proposed solutions to **three of the seven Millennium Prize Problems**: [Navier-Stokes](https://openai.com/index/navier-stokes-solution/), the [Riemann hypothesis](https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/) and [Birch and Swinnerton-Dyer](https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/). All three came with formal, computer-checkable proofs. The [Clay Mathematics Institute](https://www.claymath.org/news/millennium-prize-problems-update-2/) has stressed that considerable work remains before the results are fully understood. None of the three prizes has been awarded.
 
-Last year I read Kai-Fu Lee's *AI Superpowers*. I was already convinced that a great deal of white-collar work was going to be automated. I took the prospect seriously enough to spend much of 2025 studying AI, including a program at Berkeley.
+I have also seen what AI can do firsthand in my own field. On some of the hardest engineering problems I worked on this year, AI was better than me. On a few, it was better than any engineer I've ever worked with.
 
-What I got spectacularly wrong was how much time I had.
+The economic implications are becoming visible. In [Stripe's December survey](https://stripe.com/blog/atlas-10-year-census) of over 1,000 founders, 39% of the 2026 cohort said they would never have started their businesses without AI. The average headcount in the first six months has fallen from 3.5 full-time workers among companies founded before 2024 to 2.3 in 2026. Across the survey, 35% said AI had reduced their hiring plans.
 
-On September 8, OpenAI [proposed a solution to the Navier-Stokes problem](https://openai.com/index/navier-stokes-solution/). On November 20, mathematician Levent Alpöge [announced that he believed he'd proved the Riemann hypothesis with Claude](https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/). On December 19, OpenAI [announced a proof of the Birch and Swinnerton-Dyer conjecture](https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/).
+I think the coming years will be particularly difficult for white-collar employees. At the same time, the reduction in the number of specialists required to build a product creates enormous opportunities for entrepreneurs.
 
-Three of the seven Millennium Prize Problems. **102 days** between the first announcement and the third.
+This changed my strategic direction for 2027, as I wrote in [December with Eker](/posts/december-with-eker/).
 
-All three announcements came with computer-checkable proofs. As the [Clay Mathematics Institute pointed out on December 23](https://www.claymath.org/news/millennium-prize-problems-update-2/), there's still a great deal of work ahead for the mathematicians trying to understand the results. None of the three prizes has been awarded.
+### What I achieved at work
 
-I'm in no position to judge a proof of the Riemann hypothesis. Give me a difficult problem involving OpenShift and I'm on considerably firmer ground.
+The professional plan I made in 2025 worked. I specialized in OpenShift AI and spent several demanding months working as an AI Technical Account Manager. Model serving, gateways, evaluations and guardrails went from subjects I studied to things I dealt with in actual customer environments. I learned an enormous amount and got to test myself against some genuinely difficult problems.
 
-I've been lucky enough to work with some extraordinary engineers, the kind of people you call when half a dozen very good engineers have already run out of ideas.
+I passed four exams during the year.
 
-On some of the problems I worked on in 2026, AI was better than me. On a few, it was better than any engineer I've ever worked with.
+| Certification | Result |
+| --- | --- |
+| [Red Hat OpenShift AI (EX267)](/posts/ocp-ai-field-notes-after-ex267/) | Passed in May |
+| Red Hat OpenShift Virtualization | Passed |
+| [Google Cloud Associate Cloud Engineer](/posts/google-cloud-what-stayed-after-the-exam/) | Passed November 25, ~100 hours of preparation |
+| [Prometheus Certified Associate](/posts/prometheus-closing-the-observability-gap/) | Passed December 21, 93% on the first attempt after three weeks of study |
 
-I still catch it making mistakes. It's quite a peculiar feeling, though, to spend years acquiring the expertise to recognize an exceptionally good piece of work and then watch a machine produce one in front of you.
+The knowledge I acquired was valuable, but I've [reconsidered the role of IT certifications](/posts/how-ai-changed-my-mind-about-it-certifications/) in my development.
 
-## The other side of the hiring decision
+Do I see a deeper purpose in the work I do for a living? Honestly, no. If I had a billion dollars, I would never choose to do this work. I'd like to become a billionaire, provided I got there by building something I genuinely believed was valuable. I see that level of wealth as a measure of success, and just as importantly, getting there would require me to become someone very different from who I am today.
 
-I think we're heading into a bloody difficult period for a lot of white-collar employees and a very good one for employers.
+## Physical development
 
-A company wins another contract and the existing team can handle it. Nobody gets fired. The people on the team might even get a raise. Somewhere there's a guy trying to get into IT who'll never see the vacancy.
+As far as PRs are concerned, 2026 was a disastrous year.
 
-I got my first job in IT in my early thirties. It's very easy for me to put myself in that guy's shoes.
+| Personal record | End of 2025 | End of 2026 |
+| --- | --- | --- |
+| 5K | 21:48 | 21:48 |
+| Mile | 6:12 | 6:12 |
+| Chin-ups | 22 | 22 |
+| Pull-ups | 17 | 17 |
 
-It's taken me a good deal longer to imagine being the guy who won the contract.
+I went into the year determined to understand training better. I studied Daniels and McMillan, experimented with different strength and running blocks, and underwent two laboratory treadmill tests. The reported VO₂max dropped from 65.9 to 61.7 ml/kg/min, while the speed at my reported anaerobic threshold increased from 12 to 14 km/h. The corrected first-test figure was 67.5 ml/kg/min. See my [retest analysis](/posts/the-retest-made-less-sense/).
 
-Suppose **I'm** the one who needs four engineers. How many years would I have to work on my current salary to be comfortable paying theirs while I found out whether anybody wanted what we were building?
+An infection after my July holiday interrupted my running. Strength stalled too. My bench press went from eight reps at 75 kg to five at 80 kg and three at 85 kg, leaving me with roughly the same estimated 1RM.
 
-Now suppose I can get a working version in front of a prospective customer myself, with a little help from the very thing I'm worried is going to take my job. I can afford to be wrong about the idea. I can probably afford to be wrong about several ideas.
+In 2025 I was convinced that I was training too hard. Looking back at 2026, I suspect I went too far in the other direction, with too much precautionary rest and too little quality work. I have yet to find the right balance.
 
-I find that absolutely phenomenal.
+There were some positives. I learned to do a [single-leg squat](/posts/twenty-six-years-without-a-jump/), continued my strength training, and completed a successful [autumn cut](/posts/training-lab-october-november-2026-review/). I am particularly pleased with the consistency of my daily movement. I will continue documenting my experiments in the [Training Lab](/posts/training-lab/).
 
-There's a second part to this that I find even more interesting. Take a fairly ordinary problem in my line of work.
+## Mental development
 
-An upgrade fails. An engineer spends two days figuring out that a particularly unfortunate combination of settings caused it. He writes up what he found. A month later, a colleague on the other side of the world finds the article and gets the next customer out of trouble in ten minutes.
+I read or studied around seventeen books in 2025. In 2026 the following nine titles made it into my blog, including two I had also worked on the previous year.
 
-Then somebody has the good sense to put a check into the software.
+### Books
 
-From then on, everybody with that combination of settings gets a warning *before* they start the upgrade. God knows how many weekends that little piece of code might save over the next few years. The people who benefit most will probably never hear of either engineer.
+**Learning and thinking**
 
-I've always liked that about software.
+- Anthony Pompliano - [How to Live an Incredible Life](/posts/learning-without-mentors-pompliano-incredible-life/)
+- Shane Parrish - [The Great Mental Models, Volume 1](/posts/mental-models-that-moved-the-needle/)
 
-One of T. Harv Eker's more irritatingly obvious pieces of advice is to focus on opportunities. It took [a month with Eker](/posts/december-with-eker/) for me to spot something fairly embarrassing about my own reaction to AI.
+**Business and wealth**
 
-I'd given a great deal of thought to how soon it might be able to do the first engineer's job.
+- Derek Sivers - [Anything You Want](/posts/derek-sivers-and-the-simple-business/)
+- T. Harv Eker - [Secrets of the Millionaire Mind](/posts/december-with-eker/)
+- John Morgan - [Life Is Luck](/posts/life-is-luck/)
 
-Here's a question I wish I'd spent a good deal more time on this year.
+**Social skills**
 
-*What's become cheap enough for two or three people to build that a few thousand others would be delighted to buy?*
+- Dale Carnegie - [How to Win Friends and Influence People](/posts/dale-carnegie/carnegie-social-intelligence-os/)
 
-## My third spring
+**Health and training**
 
-Jim Rohn used to say that if you wanted a crop in the autumn, there was a fairly limited period in the spring when you could do something about it. I can think of three particularly good springs in my lifetime.
+- Jack Daniels - [Daniels' Running Formula](/posts/daniels-running-formula-core-rules/)
+- Greg McMillan - [You (Only Faster)](/posts/you-only-faster-notes/)
+- Peter Attia - [Outlive](/posts/outlive-is-not-about-living-longer/)
 
-The first came when communism collapsed in Poland and private businesses started appearing everywhere. I was a kid. I'll give myself a pass on that one.
+I am also working through *The Personal MBA*, *The ONE Thing* and *Scientific Principles of Strength Training*. I listened to Michael Gerber's *The E-Myth Revisited* during the year.
 
-When the Internet took off, I was old enough to do something about it. I was capable of spending eighteen hours a day in front of a computer and frequently did.
+The biggest mistake I made with reading was expecting myself to produce a comprehensive set of notes and a blog post for every worthwhile book. By May I had [gone more than three months without finishing one](/notes/three-months-without-a-book/). In December I introduced a simple rule of ten pages a day. That has worked remarkably well for reading and for improving my English. I make vocabulary flashcards from what I read.
 
-I played games.
+Mental models became a particular interest in the second half of the year. I started a separate Anki deck in December. The point of keeping these models is to recognize situations in my own life where I can apply them. My experiences with negotiation this year gave me several useful examples.
 
-I'm 46 now. AI is my third spring. I've felt a sense of urgency about it all year. At times it's been bloody stressful.
+Jim Rohn remains my most consistent source of intellectual input. I listened to his lectures on most mornings during my exercises and often over breakfast.
 
-For a while I found that difficult to understand. My plan for getting into AI was working remarkably well.
+I deliberately spent less time playing chess. I reached 1400 on another account, but I have decided to give serious chess study an even lower priority in 2027. My piano ambitions have produced little progress.
 
-Then it occurred to me that **I could miss this spring by working my ass off.**
+## Social development
 
-I could help customers adopt AI, answer my email faster, learn new subjects in a fraction of the time and end up with a magnificent CV.
+This was my weakest area again.
 
-You could read the whole bloody thing and still have to ask me what I'd decided to build.
+Carnegie helped me become more conscious of how I interact with people. I made very little deliberate effort to meet new people and build relationships outside my existing circles, as my trip to Serbia reminded me.
 
-## The plan that worked
+Reading John Morgan in December reinforced something I already knew. In 2027 I need to meet more people, hear about their problems and build relationships with people from whom I can learn.
 
-My plan going into 2026 was to specialize in the part of AI where my years of experience with OpenShift would count.
+## Spiritual development
 
-By May I'd passed [EX267, the OpenShift AI exam](/posts/ocp-ai-field-notes-after-ex267/). Then I got months of practical experience as an AI Technical Account Manager in one of the most demanding stretches of my career.
+A year ago, almost everything I could say about my spiritual life related to a few weeks in April. My relationship with God is in a much better place today.
 
-I worked on model serving, gateways, evaluations and guardrails. Sometimes it took people from several engineering teams to piece together what happened to a single request on its way from a customer's application to a model.
+This is one of the developments in 2026 that I am most pleased about.
 
-I learned an enormous amount and found out how well I could perform under sustained pressure. I'm proud of that.
+## Personal development (identity and character)
 
-If I had a billion dollars in the bank, would I still choose to do this work on Monday morning?
+Four matters outside work occupied a substantial amount of my time.
 
-**No bloody way.**
+- I won the first round of my dispute with Krajowa Informacja Skarbowa. The tax authority appealed to Poland's Supreme Administrative Court.
+- I submitted extensive paperwork in a separate administrative matter in May. I received an interim response in July and am still waiting.
+- I am still helping my father resolve a housing matter.
+- Finishing my apartment has taken considerably longer than I expected.
 
-I get paid to help somebody else achieve their business goals. That explains what I do for a living. It's a pretty thin answer to the question of what I want to do with my life.
+All four remain open at the end of the year.
 
-Suppose I owned the company, did exactly the same work and kept the profits. Would I feel any differently about Monday morning?
+Applying first principles thinking to custom cabinetry taught me how to assess a quote. I still lacked a good BATNA when negotiating with a carpenter. My weakest point in negotiations remains making decisions on the spot. I'll use *Let me think about it and get back to you* more often.
 
-I wouldn't.
+In retrospect, the bigger issue is how much of my time went into protecting what I had already earned. I wrote about this in [Protect the Harvest, Keep Sowing](/posts/protect-the-harvest-keep-sowing/). I spent very little time pursuing opportunities that could increase my earning power substantially.
 
-I'd love to build a business of my own. I still owe myself an answer to a much harder question.
+Eker had quite an impact on me in December. I finished studying his 17 *Wealth Files* on Christmas Eve. I changed how I handle my money, paid more attention to the people I spend time with and started catching myself blaming, justifying and complaining.
 
-**With that billion in the bank, what would I be itching to build on Monday morning?**
+## Family
 
-By the time I get on a call as a Technical Account Manager, somebody has already picked a problem worth solving, convinced a bunch of very good people to work on it together and found customers willing to pay for what they built.
+The ski trip in January and eight days in Kefalonia in July were my favorite experiences of 2026. Both were with Martynka.
 
-Quite a lot of the interesting stuff has happened before my phone rings.
+We spent practically the entire week in Greece running up and down the stairs, swimming and going down waterslides. It was an excellent reminder of why I care so much about maintaining a high level of physical fitness at 46. I can still do all of those things with my daughter.
 
-### Four exams later
+One of my goals at the beginning of the year was to put together something for her along the lines of what Pompliano and Parrish did for their children. I want to pass on the most valuable things I have learned. I also decided to study math and physics so that I could help her throughout the next fifteen years of her education.
 
-I also went back over OpenShift Virtualization and passed the exam. In October I [revised my career roadmap](/posts/strategic-ai-career-roadmap-v2/). I wanted to get comfortable working in a public cloud and close a few embarrassing gaps in my understanding of the metrics I'd been looking at for years.
+I helped her with math, sat in on her English lessons and made flashcards. Unfortunately, when the pressure at work increased, I lost track of what she was doing in both subjects. This is one of my biggest regrets of the year. I could have given you a better account of the gaps in my understanding of Prometheus than of what my daughter needed help with at school.
 
-On November 25 I passed [Google Cloud Associate Cloud Engineer](/posts/google-cloud-what-stayed-after-the-exam/). I'd budgeted about 50 hours. It took roughly 100. Of the 720 or so Anki cards I made, I kept about 120.
+She is eleven. I want to make sure that helping her is a regular part of my week regardless of how demanding work becomes.
 
-On December 21, after three weeks of study, I passed [Prometheus Certified Associate](/posts/prometheus-closing-the-observability-gap/) on my first attempt with 93%.
+## What I got wrong in 2026
 
-Two days later I published a piece [questioning the value of IT certifications in the age of AI](/posts/how-ai-changed-my-mind-about-it-certifications/). Four seems a reasonable number of exams to take in a year in which you're losing interest in exams.
-
-In May I'd already been wondering [what deserved a permanent place in my head](/posts/what-stays-what-goes/). I'd barely finished learning how to serve models with ModelMesh when I opened the release notes for a new version of OpenShift AI and found it was gone.
-
-Was Prometheus my last certification? Possibly. I wouldn't put any serious money on my ability to resist a good syllabus.
-
-The October roadmap also said I was going to start building things that were allowed to fail.
-
-If you'd like to know how I got on with that part, I can tell you to the nearest percentage point how I did on Prometheus.
-
-## Four things I thought I'd be done with by now
-
-Away from work I had four problems that took an extraordinary amount of time and energy. I thought I'd be able to tell you how at least one of them ended.
-
-I won the first round of my case against Krajowa Informacja Skarbowa. The tax authority appealed to Poland's Supreme Administrative Court. So I'm still waiting.
-
-In a separate administrative matter it took an obscene amount of work to get the paperwork ready. I submitted everything in May. In July I heard back from the people concerned. They were going to get back to me.
-
-It's December 31. I thought I'd give them the rest of the day.
-
-I'm still helping my father with a housing matter. And the apartment that was supposed to be finished by now is still waiting for the carpenter.
-
-There's a small accounting problem with annual reviews. If a letter arrives in January settling a matter I spent months on in 2026, I'll be tempted to put a tick in the 2027 column. My great achievement in 2027 will have been opening the envelope.
-
-On June 30 I wrote [Protect the Harvest, Keep Sowing](/posts/protect-the-harvest-keep-sowing/). I'd been looking at the cost of taking my daughter on holiday. How the hell had I got to 46, worked this hard to become good at a reasonably well-paid profession, and still found myself getting angry at the price of an ordinary week by the sea?
-
-I'm glad I fought the tax case. I'd help my father again. I have a few more reservations about the 38 hours I spent studying custom cabinetry.
-
-I wanted to know what made a kitchen so bloody expensive. Breaking the price down into materials, machining, labor and installation was a good exercise in *first principles thinking*. I got to the point where I could spot what was missing from a quote and argue about prices down to the last złoty.
-
-I still had a problem if the carpenter asked who else was going to do the job.
-
-That was an expensive refresher on BATNA, your best alternative to a negotiated agreement. I've done well in negotiations this year when I've had time to think through an offer. I'm much worse with somebody standing in front of me waiting for an answer. I'll be making more use of *Let me think about it and get back to you.* It would also help to have a second carpenter.
-
-Would I spend those 38 hours again? It depends on how many kitchens I intend to buy.
-
-In June, while [writing about Derek Sivers and CD Baby](/posts/derek-sivers-and-the-simple-business/), I mentioned that I was working through Josh Kaufman's *The Personal MBA* and listening to Michael Gerber's *The E-Myth Revisited*. Sivers had started by figuring out how to sell his own CD online. Then a few other musicians wanted to use what he'd built.
-
-I remember thinking there was nothing particularly earth-shattering about that observation.
-
-If I handed the next poor bastard buying a kitchen everything I'd put together, how many of those 38 hours could I save him?
-
-I have a much more precise answer to the question of whether you can fit a flush-mounted hob in a 12 mm worktop.
-
-## A disastrous year for personal records
-
-Zero.
-
-In 2025 I ran a mile in 6:12 and 5K in 21:48. Both times survived 2026. So did my records for pull-ups and chin-ups.
-
-I did my homework. I studied [Jack Daniels](/posts/daniels-running-formula-core-rules/) and [Greg McMillan](/posts/you-only-faster-notes/) in considerable detail. According to this site, it takes 22 minutes to read my notes on McMillan's *You (Only Faster)*. My best 5K is twelve seconds quicker.
-
-So far I've been unable to substantiate the claim in parentheses.
-
-I even went to a lab. My [first treadmill test](/posts/shocking-vo2max-no-base/) put my VO₂max at 65.9 ml/kg/min, miles above anything Garmin had ever given me. Eight weeks later [the lab reported 61.7](/posts/the-retest-made-less-sense/). Meanwhile my reported speed at the anaerobic threshold went from 12 to 14 km/h.
-
-I'd have gladly exchanged a good deal of this information for a 21:47.
-
-After Kefalonia in July I got sick and never quite got my running back to where I wanted it. For much of the year I'd assumed I was carrying too much fatigue. Plenty of easy work, plenty of deloads. Quite often Garmin and mySASY seemed to think I could handle more. Three times mySASY put me in the *Talented* category. It's nice to know somebody remains optimistic.
-
-I suspect I'd have done better with more hard training and fewer precautionary deloads. It's difficult to say how much the break hurt me. Combining it with an infection was lousy experimental design on my part.
-
-The [bench press was infuriating](/posts/strength-block-4-progress-stalls-and-cost/). Eight reps at 75 kg, five at 80, three at 85. More plates on the bar, fewer reps, roughly the same estimated max. I went round in circles.
-
-I did learn to do a [single-leg squat](/posts/twenty-six-years-without-a-jump/) and [brought my weight down](/posts/training-lab-october-november-2026-review/) from about 84 kg to just over 79 in the autumn.
-
-By late December my walking streak on Garmin had reached 730 days. The battery in my watch is starting to go. I'm more concerned about losing the streak than I am about replacing the watch.
-
-## What happened in Kefalonia
-
-When I sat down to write this review, my first thought about Kefalonia was how badly I ran afterwards.
-
-What a ridiculous way to remember that week.
-
-I went to Greece with my daughter for eight days. I packed two books and read precisely zero pages. We were in the pool, in the sea, up the stairs and down the slides, all day, every day. There were a few short sessions of math and two English lessons in there somewhere.
-
-In January we'd spent [28.3 hours skiing together](/posts/mastery-training-ski-progress/), covering 137.4 km. We were skiing backwards, doing little jumps in the snow park and going back up the steep red runs for the fun of it. She was the one who talked me into the snow park.
-
-Four years earlier, after our first hour with an instructor, I'd been ready to go back to the hotel. She wanted to stay. Quite a lot of what I can do on skis today follows from losing that argument to a six-year-old.
-
-If she asked me to do the whole thing again tomorrow, the 5K program could go to hell.
-
-I wish I'd been as clear about my priorities on an ordinary working day.
-
-### The next fifteen years
-
-In January I wrote about [something Anthony Pompliano and Shane Parrish had done for their children](/posts/learning-without-mentors-pompliano-incredible-life/). They'd put together the most useful things they'd learned for their kids to read one day. I'd love to do that for Martynka.
-
-On May 10 I wrote about studying mathematics and physics so I'd be useful to my daughter throughout the next fifteen years of her education.
-
-Before the month was out, Martynka had asked me to teach her math.
-
-I sat in on her English lessons, made flashcards and helped her with math. In December she showed me how she'd added two mixed numbers. She'd added the whole numbers separately and found a common denominator for the fractions.
-
-I like sitting next to her and figuring out how she got there. When work got particularly demanding, I let far too much time go by between those conversations. I lost track of what she was doing in math and English. Of all the things I let slide this year, that's the one I'm angriest with myself about.
-
-I could have given you a better account of the gaps in my understanding of Prometheus than of what my daughter needed help with at school.
-
-I'd still like her to have that collection one day. In the meantime, she's eleven and I can pull up a chair.
-
-## What I had to hear a few hundred times
-
-My morning exercises take a little over six minutes. I did them every day this year, usually with Jim Rohn for company. I'd often keep listening over breakfast.
-
-Rohn used to tell people to listen to the same talk over and over again. You hear something once, you agree with it, and by the time you could actually use the advice you've forgotten the whole damn thing.
-
-It took me most of the year to appreciate a book I'd written about on January 9. I had [a few complaints about Shane Parrish's *The Great Mental Models*, Volume 1](/posts/mental-models-that-moved-the-needle/). Too many words, vague explanations, examples that could have been better.
-
-I'd hear Elon Musk take a problem apart in an interview and bring up first principles again. I'd come across the same idea in John Morgan. Then I started spotting mental models in books whose authors had apparently managed to get through life without using the expression.
-
-By December I'd started building my own collection in Anki. I want each model to remind me of an occasion when I used it, or when it would have saved me some trouble. I doubt I'll ever have difficulty coming up with a personal example of a weak BATNA.
-
-A millionaire I saw in a YouTube Short had one piece of advice for the interviewer. Read [Dale Carnegie's *How to Win Friends and Influence People*](/posts/dale-carnegie/carnegie-social-intelligence-os/). She was absolutely right.
-
-Carnegie made me more conscious of how I treat the person in front of me. As for meeting new people, judging by my trip to Serbia I'm considerably better at getting on a plane to another country than at introducing myself to somebody when I get there.
-
-Months after reading Peter Attia's [*Outlive*](/posts/outlive-is-not-about-living-longer/), what I remember most vividly is my own declaration of war on sugar.
-
-### Ten pages a day
-
-I read or studied around seventeen books last year. I wrote about nine this year, including Carnegie and Daniels, who appeared on both lists. I'm still working through Gary Keller and Jay Papasan's *The ONE Thing*, Josh Kaufman's *The Personal MBA* and *Scientific Principles of Strength Training*. Those three can wait for next year's review.
-
-By May 10 I'd gone [more than three months without finishing a book](/notes/three-months-without-a-book/). I'd made a rule in my head that every good book deserved a proper write-up. By the time I'd included the second reading, the notes and the article in the cost of picking up the next book, I'd pretty much stopped reading.
-
-In December I started leaving a book on my bed. On quite a few nights it was 11:45 p.m. when I got around to my ten pages. That's how I finished [John Morgan's *Life Is Luck*](/posts/life-is-luck/) and acquired a fair amount of new English vocabulary along the way.
-
-I'd been hearing Rohn recommend a few pages a day practically every morning. It took a month with Eker, a man I don't particularly like, to get me to put the book on the bed.
-
-I finished the last of his 17 *Wealth Files* on Christmas Eve. I changed how I handle my money and became more selective about the company I keep. I started catching myself blaming, justifying and complaining, occasionally managing all three in the course of a single explanation.
-
-## Elsewhere in my life
-
-Last December I worried that practically everything I could say about my spiritual life concerned a few weeks in April. My relationship with God is in a much better place today. It seems slightly absurd that I have more to say here about my bench press.
-
-I made a deliberate decision to spend less time on chess this year. I played for a couple of months around April and May, then for another two weeks in December. I reached 1400 on another account. The considerably more impressive 2400 in my notes refers to a single 15-minute game against a bot.
-
-Chess is one of those perfectly respectable distractions I've been thinking about since I picked up *The ONE Thing*. Good exercise for the brain, certainly. I suspect the real reason I still want to improve is the number of hours I've already put in.
-
-Here's my test for the sunk cost fallacy. Suppose I woke up tomorrow playing exactly as well as I do today, with no recollection of how much work it took to get here. Would I give up one of my best hours to get from 1400 to 1500?
-
-I doubt it. I'll play when I feel like it. As a serious pursuit, chess is going even further down the list in 2027.
-
-Piano is progressing at much the same rate as my correspondence with the authorities.
-
-## The trouble with keeping a diary
-
-I went through this year's archive, 32 posts so far, and then opened [last year's review](/posts/2025-review-systems-mentors-cost-of-intensity/). Near the end I found these five words.
+At the end of last year's review I wrote five words.
 
 > More social. More business thinking.
 
-I'd just put both on my list for 2027.
+I could put exactly the same sentence at the end of this one.
 
-On June 30 I knew how much time I was spending defending the harvest. In July, back from Greece with a clear head, I spent [seven hours working through Jim Rohn's goal-setting exercise](/posts/no-time-to-think/). In October I wrote that I could easily spend another year preparing to build something.
+In July, I spent seven hours on Jim Rohn's goal-setting exercise and wrote about the experience in [No Time to Think](/posts/no-time-to-think/). In October, I [updated my professional roadmap](/posts/strategic-ai-career-roadmap-v2/) and committed to building things that were allowed to fail.
 
-In December Eker got me to do a little arithmetic.
+Two more certifications followed. I have no comparable result to report in building a business.
 
-Suppose what I'd been defending was worth X. How much serious effort had I put into pursuing an opportunity of my own worth ten times that?
+That is how I responded to the sense of urgency that accompanied the development of AI. I spent more time becoming better at the work I was already doing.
 
-Zero.
+I know who got my best hours this year. A customer with a problem got them. An exam with a date got them. My kitchen got the equivalent of a working week. At 11:45 p.m. I was reading a book about what to do with my life.
 
-My first explanation was that I'd spent the year working on other people's goals because I didn't have any of my own. Unfortunately, I have the July paperwork.
+### Do I need mentors?
 
-I had goals. I'd even written down why they mattered. I did very well with the ones I'd translated into work I could start on Monday morning. Some of the most important ones were waiting for things to quiet down.
+In January I wrote about [learning without mentors](/posts/learning-without-mentors-pompliano-incredible-life/). Looking at my results this year, I wonder how much that has cost me.
 
-I know who got the hours in which I think best. A customer with a problem got them. An exam with a date got them. My kitchen got the equivalent of a working week.
+In *Peak*, Anders Ericsson and Robert Pool emphasize the role of deliberate practice. The best young violinists in [Ericsson's study](https://www.edweek.org/teaching-learning/opinion-peak-an-interview-with-anders-ericsson-robert-pool/2016/04) averaged roughly 10,000 hours of practice by the age of twenty, guided by experienced teachers. If putting in the hours were sufficient, most of us who spend our working lives at a keyboard would be exceptional typists.
 
-At 11:45 p.m. I was reading a book about what to do with my life.
+I've relied on books and AI for running and strength training. I decide which data and observations are relevant enough to give the AI. A coach watching me train might spot something I never thought to mention. Garbage in, garbage out. In chess, too, I identify my own weaknesses. The numbers suggest I may be missing something.
 
-There's a line in one of [Jim Rohn's talks](https://thinkitbeit.com/captivate-podcast/four-powerful-emotions-that-will-instantly-change-your-life/) that I've heard God knows how many times over breakfast.
+What worries me most is repeating this pattern in business. I could study marketing and sales for years, become extremely knowledgeable and still have very little to show for it. Perhaps what I'm missing is a mentor who can identify weaknesses I cannot see for myself.
 
-> The world admires the doers.
+## Priorities for 2027
 
-For once I'm going to put in a good word for myself. I *am* a doer. Give me a difficult problem, a deadline and a customer who needs an answer and you'll have a hell of a job getting me to leave it alone.
+My main professional priority will be developing a business. I want to study marketing and sales, talk to more people and start testing ideas in the real world. I will judge my progress by what I do with that knowledge and whether anybody finds what I create useful.
 
-What finally made sense to me this morning was where all that urgency went. Every time I felt I was falling behind on AI, I put in a few more hours getting better at the job I already had.
+I also want to adopt John Morgan's approach to goal-setting. I will select three major goals for the year, define what success looks like and review my actual progress against them every week.
 
-It worked. Given a choice between hiring the December 2025 version of me and the one writing this, I'd hire this one in a heartbeat.
+Gary Keller's *The ONE Thing* is particularly relevant to the way I have been using my time. Before I start ticking things off in my diary each morning, I want to identify the most important thing I can do that day and give it a proper place in my schedule. In the evening, I will record whether I actually did it.
 
-Ask the two of us what we think is worth building and I suspect we'd both reach for a book.
-
-## What I want from 2027
-
-John Morgan picks three goals for the year. What impressed me was how fanatical he is about keeping track of them. I spent seven hours on mine one weekend in July. I'd like to know how much attention I gave them the following Tuesday.
-
-I want to give my three goals the kind of attention I give an exam once I've booked it. For each I'll write down what would count as success, how I'll measure progress and what I can do about it this week.
-
-Each morning, before I fill a page of my diary with things I'll enjoy crossing off, I want to pick the goal that most needs my attention and ask myself what Gary Keller and Jay Papasan call [the Focusing Question](https://the1thing.com/how-to-prioritize-your-life-with-2-simple-questions/).
-
-> What's the ONE Thing I can do such that by doing it everything else will be easier or unnecessary?
-
-My answer today was to review 2026 so I could decide which three results are worth pursuing in 2027 and what to do about each of them in the first week of January. I'm already in danger of spending the rest of the day polishing the review.
-
-Starting tomorrow I'll put my answer in the diary with a time next to it. In the evening I want to record what I actually did. Once a week I'll compare the results with the plan. If the same task keeps turning up untouched, I'll have to decide what I'm prepared to drop to make room for it.
-
-With Martynka there's a much simpler place to start. I want to sit down with her, find out what she's working on in math and English and agree on when we'll do it together each week. I want her to know when she can count on me, especially in the weeks when work gets ugly.
-
-### What I'd like to see in the diary
-
-I want to get as good at thinking about business as I've become at figuring out how to learn something. There's a magnificent list of books on marketing and sales waiting for me. At ten pages a day I'll have 310 pages to my credit by the end of January.
-
-I'm more interested in what I'll be able to write down next to that figure. Who did I talk to? What did I build? Did anybody use it a second time without my having to ask?
-
-If I put something in the hands of three people on Monday and by Friday all three are back to using Excel, I'll be pissed off. I'll also have a very good reason to pull up a chair and pay attention to what they're doing in Excel.
-
-If I set aside the following Tuesday morning to talk to one of them and spend two hours reading about sales instead, I know exactly what belongs in the diary.
-
-*I didn't make the call.*
-
-John Morgan got me thinking about how much say I have in my own luck. I can't predict what will come out of a conversation. I can make damn sure I have more of them. I'm particularly curious about the people who looked at the same developments in AI that I did this year and saw an opportunity to make something they'd wanted to make for years.
-
-If I wait another six months to get started, I'll probably have a much more capable model to work with. So will the guy who's spent those six months talking to the people I was hoping to reach.
-
-One last thing about Aelos.
-
-I can tell you, to within one person, the size of the engineering team Aelos reckons it would have needed without AI. I couldn't tell you how many people Aelos helped move this year. That probably tells you as much about where my attention went in 2026 as anything else in this review.
-
-I keep thinking about the 39% of founders in Stripe's 2026 group who said they'd never have started without AI. I'd love to go back in a few years and find a story like this among them.
-
-A company that could never have afforded to start with five engineers gets off the ground with one.
-
-So many people find what they've built useful that there's work for all five.
+When I sit down to review 2027, I want to be able to tell you what I built, how much time I gave to the people I care about, and what changed as a result. I already know I can work hard.
