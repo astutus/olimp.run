@@ -172,6 +172,14 @@ Two more certifications followed. I have no comparable result to report in build
 
 That is how I responded to the sense of urgency that accompanied the development of AI. I spent more time becoming better at the work I was already doing.
 
+Some time ago, while reading Charles Duhigg's *The Power of Habit*, I tried to identify the reward behind one of my own habits. I would mindlessly cycle through the same five websites. It took me three days to figure out what I was getting out of it. I felt busy, and that was enough to make me feel justified in how I was spending my time.
+
+I recognize the same pattern today in activities that genuinely are useful. Doing something productive gives me a sense of satisfaction, even when I have made little progress toward my most important goals. Being busy has become a reward in itself.
+
+There is something I'm genuinely proud of, though. Following Jim Rohn's advice, I started keeping a diary of my daily tasks on July 25, 2025, and have filled it in practically every day since. Morning Anki reviews, two two-hour blocks of deep work for whatever I'm studying, daily exercises, and regular running and strength training have all become part of my routine. I can relate to Keller's point about how much easier a habit is to maintain once established. Getting started now feels like it takes perhaps 5% of the effort it once did.
+
+Yet there are days when I mark five different tasks in my diary with a P for priority. I have spent the past seventeen months building a system for getting things done. It's time to refine the way I choose what goes into it.
+
 I know who got my best hours this year. A customer with a problem got them. An exam with a date got them. My kitchen got the equivalent of a working week. At 11:45 p.m. I was reading a book about what to do with my life.
 
 ### Do I need mentors?
@@ -190,6 +198,6 @@ My main professional priority will be developing a business. I want to study mar
 
 I also want to adopt John Morgan's approach to goal-setting. I will select three major goals for the year, define what success looks like and review my actual progress against them every week.
 
-Gary Keller's *The ONE Thing* is particularly relevant to the way I have been using my time. Before I start ticking things off in my diary each morning, I want to identify the most important thing I can do that day and give it a proper place in my schedule. In the evening, I will record whether I actually did it.
+Gary Keller's *The ONE Thing* might help me break that loop. Before I start ticking things off in my diary each morning, I want to identify the most important thing I can do that day and give it a proper place in my schedule. In the evening, I will record whether I actually did it. I want that to be the source of satisfaction at the end of the day.
 
 When I sit down to review 2027, I want to be able to tell you what I built, how much time I gave to the people I care about, and what changed as a result. I already know I can work hard.
