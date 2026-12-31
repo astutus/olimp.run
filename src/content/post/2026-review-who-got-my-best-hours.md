@@ -32,7 +32,7 @@ I'm using the five dimensions of growth I defined in [From Soldier to Commander]
 
 For me, the defining development of 2026 was the speed at which AI advanced. After reading Kai-Fu Lee's *AI Superpowers* in 2025, I expected substantial disruption of white-collar work. I seriously underestimated how soon it would happen.
 
-In just 102 days, from September 8 to December 19, we saw AI contribute to proposed solutions to **three of the seven Millennium Prize Problems**: [Navier-Stokes](https://openai.com/index/navier-stokes-solution/), the [Riemann hypothesis](https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/) and [Birch and Swinnerton-Dyer](https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/). All three came with formal, computer-checkable proofs. The [Clay Mathematics Institute](https://www.claymath.org/news/millennium-prize-problems-update-2/) has stressed that considerable work remains before the results are fully understood. None of the three prizes has been awarded.
+In just 102 days, from September 8 to December 19, AI contributed to proposed solutions to **three of the seven Millennium Prize Problems**: [Navier-Stokes](https://openai.com/index/navier-stokes-solution/), the [Riemann hypothesis](https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/) and [Birch and Swinnerton-Dyer](https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/). All three came with formal, computer-checkable proofs. The [Clay Mathematics Institute](https://www.claymath.org/news/millennium-prize-problems-update-2/) has stressed that considerable work remains before the results are fully understood. None of the three prizes has been awarded.
 
 I have also seen what AI can do firsthand in my own field. On some of the hardest engineering problems I worked on this year, AI was better than me. On a few, it was better than any engineer I've ever worked with.
 
@@ -70,7 +70,7 @@ As far as PRs are concerned, 2026 was a disastrous year.
 | Chin-ups | 22 | 22 |
 | Pull-ups | 17 | 17 |
 
-I went into the year determined to understand training better. I studied Daniels and McMillan, experimented with different strength and running blocks, and underwent two laboratory treadmill tests. The reported VO₂max dropped from 65.9 to 61.7 ml/kg/min, while the speed at my reported anaerobic threshold increased from 12 to 14 km/h. The corrected first-test figure was 67.5 ml/kg/min. See my [retest analysis](/posts/the-retest-made-less-sense/).
+I went into the year determined to understand training better. I studied Daniels and McMillan, experimented with different strength and running blocks, and underwent two laboratory treadmill tests. The reported VO₂max dropped from 65.9 to 61.7 ml/kg/min, while the speed at my reported anaerobic threshold increased from 12 to 14 km/h. The corrected first-test figure was 67.5 ml/kg/min. I examined the discrepancy in my [retest analysis](/posts/the-retest-made-less-sense/).
 
 An infection after my July holiday interrupted my running. Strength stalled too. My bench press went from eight reps at 75 kg to five at 80 kg and three at 85 kg, leaving me with roughly the same estimated 1RM.
 
@@ -154,7 +154,7 @@ We spent practically the entire week in Greece running up and down the stairs, s
 
 One of my goals at the beginning of the year was to put together something for her along the lines of what Pompliano and Parrish did for their children. I want to pass on the most valuable things I have learned. I also decided to study math and physics so that I could help her throughout the next fifteen years of her education.
 
-I helped her with math, sat in on her English lessons and made flashcards. Unfortunately, when the pressure at work increased, I lost track of what she was doing in both subjects. This is one of my biggest regrets of the year. I could have given you a better account of the gaps in my understanding of Prometheus than of what my daughter needed help with at school.
+I helped her with math, sat in on her English lessons and made flashcards. Unfortunately, when the pressure at work increased, I lost track of what she was doing in both subjects. This is one of my biggest regrets of the year. I had a much clearer picture of the gaps in my understanding of Prometheus than of what my daughter needed help with at school.
 
 She is eleven. I want to make sure that helping her is a regular part of my week regardless of how demanding work becomes.
 
@@ -168,7 +168,7 @@ I could put exactly the same sentence at the end of this one.
 
 In July, I spent seven hours on Jim Rohn's goal-setting exercise and wrote about the experience in [No Time to Think](/posts/no-time-to-think/). In October, I [updated my professional roadmap](/posts/strategic-ai-career-roadmap-v2/) and committed to building things that were allowed to fail.
 
-Two more certifications followed. I have no comparable result to report in building a business.
+Two more certifications followed. I have yet to achieve a comparable milestone in building a business.
 
 That is how I responded to the sense of urgency that accompanied the development of AI. I spent more time becoming better at the work I was already doing.
 
@@ -186,7 +186,7 @@ I know who got my best hours this year. A customer with a problem got them. An e
 
 In January I wrote about [learning without mentors](/posts/learning-without-mentors-pompliano-incredible-life/). Looking at my results this year, I wonder how much that has cost me.
 
-In *Peak*, Anders Ericsson and Robert Pool emphasize the role of deliberate practice. The best young violinists in [Ericsson's study](https://www.edweek.org/teaching-learning/opinion-peak-an-interview-with-anders-ericsson-robert-pool/2016/04) averaged roughly 10,000 hours of practice by the age of twenty, guided by experienced teachers. If putting in the hours were sufficient, most of us who spend our working lives at a keyboard would be exceptional typists.
+In *Peak*, Anders Ericsson and Robert Pool emphasize the role of deliberate practice. The best young violinists in [Ericsson's study](https://www.edweek.org/teaching-learning/opinion-peak-an-interview-with-anders-ericsson-robert-pool/2016/04) averaged roughly 10,000 hours of practice by the age of twenty, guided by experienced teachers. If putting in the hours were sufficient, people who spend their working lives at a keyboard would all become exceptional typists.
 
 I've relied on books and AI for running and strength training. I decide which data and observations are relevant enough to give the AI. A coach watching me train might spot something I never thought to mention. Garbage in, garbage out. In chess, too, I identify my own weaknesses. The numbers suggest I may be missing something.
 
@@ -200,4 +200,4 @@ I also want to adopt John Morgan's approach to goal-setting. I will select three
 
 Gary Keller's *The ONE Thing* might help me break that loop. Before I start ticking things off in my diary each morning, I want to identify the most important thing I can do that day and give it a proper place in my schedule. In the evening, I will record whether I actually did it. I want that to be the source of satisfaction at the end of the day.
 
-When I sit down to review 2027, I want to be able to tell you what I built, how much time I gave to the people I care about, and what changed as a result. I already know I can work hard.
+When I sit down to review 2027, I want to have a clear record of what I built, how much time I gave to the people I care about, and what changed as a result. I already know I can work hard.
